@@ -20,8 +20,13 @@ h3{
 p{
     color: magenta;
 }
+a{
+    color: white;
+}
 
-
+section{
+    height: 100px;
+}
 
 .bitcount-grid-double {
   font-family: "Bitcount Grid Double", system-ui;
