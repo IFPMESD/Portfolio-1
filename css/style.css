@@ -1,9 +1,26 @@
 body{
-    background-color: purple;
+    background-color: blue;
+}
+h1, h2, h3{
+    color: magenta; 
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 242;
+    font-style: normal;
 }
 h1{
-    color: cyan;
+    font-size: 2.986rem
 }
+h2{
+    font-size: 2.488rem;
+}
+h3{
+    font-size: 2.074rem;
+}
+p{
+    color: magenta;
+}
+
 
 
 .bitcount-grid-double {
