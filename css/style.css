@@ -25,7 +25,8 @@ p{
 }
 a{
     color: blue;
-    text-decoration: wavy;
+    text-decoration-line: none;
+    text-decoration-style: wavy;
 }
 
 section{
@@ -50,7 +51,7 @@ a:link{
     color: blue;
 }
 a:hover{
-    
+    color: yellow; 
 }
 
 
