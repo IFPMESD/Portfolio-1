@@ -22,11 +22,7 @@ h3{
 }
 p{
     color: rgb(97, 20, 148);
-}
-a{
-    color: blue;
-    text-decoration-line: none;
-    text-decoration-style: wavy;
+    line-height: 1.6;
 }
 
 section{
@@ -47,14 +43,23 @@ section{
 .icon{
     color: purple;
 }
-a:link{
-    color: blue;
+
+.navbar {
+  background-color: #333;
+  padding: 0 20px;
 }
-a:hover{
-    color: yellow; 
+.nav-links {
+  list-style: none; 
+  display: flex;         
+  gap: 10px;             
 }
-
-
-
+.nav-links a {
+  display: block;        
+  color: white;
+  text-decoration: none; 
+  padding: 16px 20px;
+  font-family: sans-serif;
+  transition: background-color 0.2s ease;
+}
 
    
