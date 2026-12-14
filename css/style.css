@@ -45,7 +45,7 @@ section{
 }
 
 .navbar {
-  background-color: #333;
+  background-color: rgb(255, 152, 126);
   padding: 0 20px;
 }
 .nav-links {
@@ -55,11 +55,18 @@ section{
 }
 .nav-links a {
   display: block;        
-  color: white;
+  color: purple;
   text-decoration: none; 
   padding: 16px 20px;
   font-family: sans-serif;
   transition: background-color 0.2s ease;
 }
-
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid black;
+}
+/* add an image */
+/* add some description / detail to extracurriculars and projects. */
    
