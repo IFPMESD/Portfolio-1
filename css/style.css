@@ -1,3 +1,6 @@
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-color: rgb(255, 166, 0);
     margin: 0;
@@ -55,10 +58,31 @@ header{
     justify-content: center;
     align-items: center;
 }
+@media(max-width: 87.5rem){
+    header {
+        background-image: radial-gradient(circle, #ffba3b 0%, #ff8398 100%);
+    }
+
+}
+
+@media(max-width: 87.5rem){
+    .nav-links {
+        list-style: none; 
+        display: flex; 
+        flex-direction: column;
+        justify-content: center;        
+        gap: 10px;  
+    }
+
+}
+
+
 
 .navbar {
   background-color: transparent;
   padding: 0 20px;
+  position: sticky;
+  top: 0; 
 }
 .nav-links {
   list-style: none; 
@@ -82,5 +106,3 @@ img{
     border: 2px solid pink;
     border-radius: 50%
 }
-/* add an image */
-/* add some description / detail to extracurriculars and projects. */
